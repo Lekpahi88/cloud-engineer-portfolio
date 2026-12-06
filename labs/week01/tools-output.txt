@@ -1,0 +1,8 @@
+OK       git         git version 2.55.0
+OK       aws         aws-cli/2.43.3 Python/3.14.10 Linux/7.3.0-11-generic exe/x86_64.ubuntu.26
+OK       terraform   Terraform v1.17.3
+OK       docker      Docker version 29.10.1, build c48360f
+OK       kubectl     Client Version: v1.37.3
+OK       python3     Python 3.14.8
+OK       jq          jq-1.8.2
+OK       shellcheck  version: 0.11.0
